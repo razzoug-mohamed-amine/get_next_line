@@ -6,7 +6,7 @@
 /*   By: mrazzoug <mrazzoug@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 13:06:56 by mrazzoug          #+#    #+#             */
-/*   Updated: 2026/11/22 16:15:21 by mrazzoug         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:27:36 by mrazzoug         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -114,8 +114,6 @@ char	*get_next_line(int fd)
 	if (fd < 0 || BUFFER_SIZE <= 0)
 		return (NULL);
 	if (read_to_list(&head, fd) < 0)
-		return (NULL);
-	if (!ft_line_len(head))
 		return (NULL);
 	line = build_line(head, ft_line_len(head));
 	if (!line)
